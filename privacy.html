@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1B4D26" />
+    <title>Privacy Policy — SafeRack QR (ADSIA Logistics)</title>
+    <link rel="icon" type="image/png" href="./icons/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: #f4f6f4;
+        color: #1b211d;
+        line-height: 1.65;
+      }
+      header {
+        background: #18211b;
+        color: #ffffff;
+        padding: 28px 20px;
+      }
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+      }
+      .brand h1 {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 800;
+      }
+      .brand p {
+        margin: 2px 0 0;
+        font-size: 12px;
+        color: #b7cebc;
+      }
+      main {
+        padding: 28px 16px 48px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #d4ddd7;
+        border-radius: 22px;
+        padding: 28px;
+      }
+      h2 {
+        margin: 24px 0 8px;
+        font-size: 16px;
+        font-weight: 800;
+        color: #174921;
+      }
+      h2:first-of-type {
+        margin-top: 8px;
+      }
+      p,
+      li {
+        font-size: 14px;
+        color: #36413a;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .meta {
+        font-size: 12px;
+        color: #58665d;
+        margin-bottom: 18px;
+      }
+      a {
+        color: #1f5e2c;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap brand">
+        <img src="./icons/icon-192.png" alt="SafeRack QR" />
+        <div>
+          <h1>SafeRack QR — Privacy Policy</h1>
+          <p>ADSIA Logistics Warehouse Rack Safety &amp; Inspection System</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="card">
+        <p class="meta"><strong>Effective Date:</strong> December 29, 2026 &nbsp;•&nbsp; <strong>Application ID:</strong> com.adsia.saferackqr</p>
+
+        <h2>1. Overview</h2>
+        <p>
+          <strong>SafeRack QR</strong> is an internal enterprise mobile and web application developed
+          for <strong>ADSIA Logistics</strong> warehouse operations (CPW &amp; MILO facilities) to
+          perform pallet rack safety inspections, scan rack QR/barcode labels, and synchronize
+          inspection records with ADSIA's authorized Google Sheets database (<code>SafeRack_QR_DB</code>).
+        </p>
+
+        <h2>2. Information We Collect and Use</h2>
+        <ul>
+          <li>
+            <strong>Account &amp; Role Information:</strong> Authorized user email address, full name,
+            department, and access role (Admin, Inspector, or Viewer) used solely for role-based
+            authentication and attributing safety inspection records.
+          </li>
+          <li>
+            <strong>Inspection &amp; Scan Data:</strong> Rack/bin identifiers, safety checklist results
+            (upright frame, beam locks, anchor bolts, load signage, load compliance, aisle clearance),
+            timestamps, remarks, and barcode scan logs.
+          </li>
+          <li>
+            <strong>Camera &amp; Photo Evidence:</strong> Camera access is requested solely to scan
+            physical warehouse rack QR codes/barcodes and, when chosen by an Inspector or Admin, to
+            capture or attach rack condition photos as inspection evidence. Camera frames used for
+            barcode scanning are processed entirely on-device and are never uploaded or stored.
+          </li>
+        </ul>
+
+        <h2>3. Offline Storage &amp; Data Synchronization</h2>
+        <p>
+          To support warehouse zones without internet connectivity, SafeRack QR temporarily caches
+          authorized bin locations, inspection history, and pending offline submissions locally on
+          the device using browser/WebView storage (IndexedDB and localStorage). Queued records
+          automatically synchronize over HTTPS to ADSIA's authorized Google Apps Script / Google
+          Sheets backend once connectivity returns.
+        </p>
+
+        <h2>4. Data Sharing &amp; Third Parties</h2>
+        <p>
+          SafeRack QR does <strong>not</strong> sell, rent, or share user data with third-party
+          advertisers or analytics brokers. Operational inspection data is transmitted strictly
+          between the device and ADSIA Logistics' managed Google Workspace (Google Sheets / Google
+          Apps Script) environment over encrypted HTTPS connections.
+        </p>
+
+        <h2>5. Data Security &amp; Retention</h2>
+        <p>
+          All network communication uses HTTPS encryption. Access to the application requires an
+          active ADSIA-authorized email and PIN managed by the IT/Admin team. Inspection logs are
+          retained according to ADSIA Logistics' internal warehouse safety compliance policies.
+        </p>
+
+        <h2>6. Account Removal &amp; Contact</h2>
+        <p>
+          Authorized personnel may request account deactivation or data inquiries by contacting the
+          ADSIA Logistics IT / Admin team:
+        </p>
+        <p>
+          <strong>ADSIA Logistics — IT / Admin</strong><br />
+          Email: <a href="mailto:dmaison.marketing@gmail.com">dmaison.marketing@gmail.com</a><br />
+          App Portal: <a href="./install.html">SafeRack QR Install Page</a>
+        </p>
+      </article>
+    </main>
+  </body>
+</html>

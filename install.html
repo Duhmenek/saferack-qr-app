@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1B4D26" />
+    <title>Install SafeRack QR — ADSIA Logistics</title>
+    <link rel="icon" type="image/png" href="./icons/favicon.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --adsia-dark: #18211b;
+        --adsia-forest: #1f5e2c;
+        --adsia-forest-hover: #174921;
+        --adsia-soft: #edf4ee;
+        --adsia-border: #d4ddd7;
+        --adsia-bg: #f4f6f4;
+        --adsia-text: #1b211d;
+        --adsia-muted: #58665d;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: var(--adsia-bg);
+        color: var(--adsia-text);
+        -webkit-font-smoothing: antialiased;
+      }
+      .hero {
+        background: linear-gradient(160deg, #16241a 0%, #1b3a23 65%, #131c16 100%);
+        color: #ffffff;
+        padding: 36px 20px 64px;
+        text-align: center;
+      }
+      .hero-inner {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      .logo {
+        width: 84px;
+        height: 84px;
+        border-radius: 22px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .eyebrow {
+        margin: 14px 0 4px;
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: #b7cebc;
+      }
+      h1 {
+        margin: 0;
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        margin: 6px 0 16px;
+        font-size: 14px;
+        color: #c7d6cb;
+      }
+      .version-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        font-size: 12px;
+        font-weight: 700;
+        color: #dce9df;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #8bbf96;
+      }
+      .container {
+        max-width: 780px;
+        margin: -36px auto 40px;
+        padding: 0 16px;
+        display: grid;
+        gap: 18px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid var(--adsia-border);
+        border-radius: 24px;
+        padding: 24px;
+        box-shadow: 0 4px 20px rgba(20, 32, 24, 0.05);
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+      @media (min-width: 680px) {
+        .grid-2 {
+          grid-template-columns: 1.25fr 0.95fr;
+          align-items: center;
+        }
+      }
+      .card-title {
+        margin: 0 0 6px;
+        font-size: 18px;
+        font-weight: 800;
+        color: var(--adsia-text);
+      }
+      .card-desc {
+        margin: 0 0 18px;
+        font-size: 13px;
+        line-height: 1.55;
+        color: var(--adsia-muted);
+      }
+      .btn-stack {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 14px 18px;
+        border-radius: 14px;
+        font-size: 14px;
+        font-weight: 800;
+        text-decoration: none;
+        cursor: pointer;
+        border: none;
+        transition: background 0.15s ease, transform 0.1s ease;
+      }
+      .btn:active {
+        transform: scale(0.99);
+      }
+      .btn-primary {
+        background: var(--adsia-forest);
+        color: #ffffff;
+      }
+      .btn-primary:hover {
+        background: var(--adsia-forest-hover);
+      }
+      .btn-secondary {
+        background: var(--adsia-soft);
+        color: var(--adsia-forest-hover);
+        border: 1px solid #c6dbc9;
+      }
+      .btn-secondary:hover {
+        background: #dfece2;
+      }
+      .btn-outline {
+        background: #ffffff;
+        color: var(--adsia-text);
+        border: 1px solid var(--adsia-border);
+        font-size: 13px;
+        padding: 10px 14px;
+      }
+      .btn-outline:hover {
+        background: #f5f7f5;
+      }
+      .qr-box {
+        background: #f7f9f7;
+        border: 1px solid #dfe7e1;
+        border-radius: 20px;
+        padding: 18px;
+        text-align: center;
+      }
+      .qr-img {
+        width: 196px;
+        height: 196px;
+        max-width: 100%;
+        border-radius: 14px;
+        background: #ffffff;
+        padding: 10px;
+        border: 1px solid #d4ddd7;
+        display: block;
+        margin: 0 auto 12px;
+      }
+      .qr-caption {
+        margin: 0;
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--adsia-text);
+      }
+      .qr-url {
+        margin: 4px 0 12px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 10.5px;
+        color: var(--adsia-muted);
+        word-break: break-all;
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      @media (min-width: 640px) {
+        .steps {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      .step-card {
+        background: #f7f9f7;
+        border: 1px solid #e3eae5;
+        border-radius: 16px;
+        padding: 16px;
+      }
+      .step-card h3 {
+        margin: 0 0 8px;
+        font-size: 14px;
+        font-weight: 800;
+        color: var(--adsia-forest-hover);
+      }
+      .step-card ol {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 12.5px;
+        line-height: 1.65;
+        color: #36413a;
+      }
+      .note-bar {
+        margin-top: 14px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        background: var(--adsia-soft);
+        border: 1px solid #c6dbc9;
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--adsia-forest-hover);
+      }
+      footer {
+        text-align: center;
+        padding: 8px 16px 32px;
+        font-size: 12px;
+        color: var(--adsia-muted);
+      }
+      footer a {
+        color: var(--adsia-forest);
+        font-weight: 700;
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      @media print {
+        body {
+          background: #ffffff;
+        }
+        .hero {
+          background: #18211b !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+          padding: 24px 16px 40px;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .card {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <img src="./icons/icon-192.png" alt="SafeRack QR Logo" class="logo" />
+        <p class="eyebrow">ADSIA Logistics</p>
+        <h1>SafeRack QR</h1>
+        <p class="subtitle">Official Warehouse Rack Safety &amp; QR/Barcode Inspection App</p>
+        <div class="version-pill">
+          <span class="dot"></span>
+          <span id="version-label">Latest Auto-Updating Release</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div class="grid-2">
+          <div>
+            <h2 class="card-title">Install SafeRack QR on Your Phone</h2>
+            <p class="card-desc">
+              Choose the Android APK for native mobile installation with automatic Over-The-Air
+              updates, or open the Web App (PWA) for instant installation on Android &amp; iPhone.
+            </p>
+            <div class="btn-stack no-print">
+              <a href="./SafeRack-QR.apk" download="SafeRack-QR.apk" class="btn btn-primary">
+                <span>⬇</span>
+                <span>Download Android APK (Recommended)</span>
+              </a>
+              <a href="./" class="btn btn-secondary">
+                <span>📱</span>
+                <span>Open Web App / Install PWA (Android &amp; iPhone)</span>
+              </a>
+            </div>
+            <div class="note-bar">
+              <strong>Auto-Updates Enabled:</strong> After installing once, future app updates
+              download automatically—no need to uninstall and reinstall.
+            </div>
+          </div>
+
+          <div class="qr-box">
+            <img
+              src="./icons/install-qr.png"
+              alt="Scan QR to Install SafeRack QR"
+              class="qr-img"
+            />
+            <p class="qr-caption">Scan with Phone Camera to Install</p>
+            <p class="qr-url">https://duhmenek.github.io/saferack-qr-app/install.html</p>
+            <button type="button" onclick="window.print()" class="btn btn-outline no-print">
+              🖨️ Print QR Install Poster
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card-title">Quick Installation Guide</h2>
+        <p class="card-desc">
+          Sign in with your assigned ADSIA email and 4-digit PIN after installing. Works online and
+          in Full Offline Mode with automatic Google Sheets sync.
+        </p>
+        <div class="steps">
+          <div class="step-card">
+            <h3>Android (Direct APK Install)</h3>
+            <ol>
+              <li>Tap <strong>Download Android APK</strong> above.</li>
+              <li>Open the downloaded <code>SafeRack-QR.apk</code> file.</li>
+              <li>If prompted, tap <strong>Settings → Allow from this source</strong>, then tap <strong>Install</strong>.</li>
+              <li>Open <strong>SafeRack QR</strong> and sign in with your ADSIA email &amp; PIN.</li>
+            </ol>
+          </div>
+          <div class="step-card">
+            <h3>iPhone &amp; Android (Instant Web App / PWA)</h3>
+            <ol>
+              <li>Tap <strong>Open Web App / Install PWA</strong> above.</li>
+              <li><strong>Android Chrome:</strong> Tap <strong>⋮ Menu → Install app</strong>.</li>
+              <li><strong>iPhone Safari:</strong> Tap <strong>Share → Add to Home Screen</strong>.</li>
+              <li>Launch <strong>SafeRack QR</strong> straight from your Home Screen.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      ADSIA Logistics • CPW &amp; MILO Warehouse Safety System &nbsp;•&nbsp;
+      <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+
+    <script>
+      fetch('./ota/version.json?t=' + Date.now(), { cache: 'no-store' })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (data && data.version) {
+            const el = document.getElementById('version-label');
+            if (el) el.textContent = 'Version v' + data.version + ' • Auto-Updating';
+          }
+        })
+        .catch(() => {});
+    </script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "SafeRack QR — ADSIA Rack Safety",
+  "short_name": "SafeRack QR",
+  "description": "ADSIA Logistics mobile warehouse pallet rack QR & barcode safety inspection app connected to Google Sheets.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#18211B",
+  "theme_color": "#1B4D26",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
